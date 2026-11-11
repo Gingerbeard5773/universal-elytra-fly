@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dinosaurwizard.elytrafly.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityAccessor",
+    "EntityMixin",
+    "FireworkRocketEntityMixin",
+    "LivingEntityMixin",
+    "LocalPlayerEntityMixin",
+    "PlayerEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "univeral-elytra-fly",
+  "version": "${version}",
+  "name": "Universal Elytra Fly",
+  "description": "A meteor addon featuring an elytra fly designed for reliability.",
+  "authors": [
+    "dinosaurwizard"
+  ],
+  "contact": {
+    "sources": "https://github.com/Gingerbeard5773/universal-elytra-fly"
+  },
+  "icon": "assets/elytrafly/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "dinosaurwizard.elytrafly.UniversalElytraFlyAddon"
+    ]
+  },
+  "mixins": [
+    "elytrafly.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "52,166,237",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=${jdk_version}",
+    "minecraft": "${minecraft_version}",
+    "meteor-client": "*"
+  }
+}
