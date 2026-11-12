@@ -46,7 +46,7 @@ public class FakeFly extends ElytraFlightMode {
 
     @Override
     public void onEndElytraDrop() {}
-    
+
     @Override
     public void onPlaySound(PlaySoundEvent event) {
         super.onPlaySound(event);
@@ -93,7 +93,9 @@ public class FakeFly extends ElytraFlightMode {
     public boolean canEndFlight() {
         return false;
     }
-    
+
+    // @see PlayerEntityMixin
+
     public boolean shouldDoChestSwapExploit() {
         if (!elytraFly.inFlight || elytraFly.isResettingElytra()) return false;
 
@@ -104,7 +106,6 @@ public class FakeFly extends ElytraFlightMode {
         return true;
     }
 
-    // Called remotely in PlayerEntityMixin. Doing this solves kick issues that would otherwise plague FakeFly.
     public void doChestSwapExploit() {
         int slot = getElytraItemSlot();
         if (slot == -1) return;
