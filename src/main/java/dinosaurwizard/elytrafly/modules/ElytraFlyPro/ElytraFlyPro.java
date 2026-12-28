@@ -366,16 +366,14 @@ public class ElytraFlyPro extends Module {
 
     @Override
     public void onActivate() {
-        if (mc.player != null && mc.player.onGround()) {
+        if (mc.player.onGround()) {
             inFlight = false;
         }
 
-        if (isActive()) {
-            currentMove.onActivate();
+        currentMove.onActivate();
 
-            currentMode.onActivate();
-            currentMode.onActivateChestSwap();
-        }
+        currentMode.onActivate();
+        currentMode.onActivateChestSwap();
     }
 
     @Override
@@ -458,8 +456,6 @@ public class ElytraFlyPro extends Module {
 
     @EventHandler
     private void onPlaySound(PlaySoundEvent event) {
-        if (mc.player == null) return;
-
         currentMode.onPlaySound(event);
     }
 
