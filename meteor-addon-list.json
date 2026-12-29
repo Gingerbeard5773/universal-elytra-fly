@@ -1,0 +1,9 @@
+{
+  "tags": ["Movement"],
+  "supported_versions": ["26.4.1"],
+  "feature_directories": {
+    "commands": [],
+    "modules": ["modules"],
+    "hud_elements": []
+  }
+}
